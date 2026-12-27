@@ -1,6 +1,8 @@
 
 # NOIR. — Premium Barbershop
 
+🌐 **Live Demo:** https://den-dombrovskyi.github.io/noir-barber/
+
 A modern, responsive landing page for a premium barbershop.
 
 ## About the Project
