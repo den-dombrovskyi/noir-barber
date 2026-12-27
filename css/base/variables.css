@@ -1,0 +1,25 @@
+:root {
+  /* Colors */
+  --color-bg: #11100f;
+  --color-bg-light: #191715;
+  --color-gold: #c9a45c;
+  --color-gold-light: #e0c17c;
+  --color-white: #f5f2eb;
+  --color-text: #b7b2a9;
+
+  --gradient-gold: linear-gradient(
+    110deg,
+    #b88a3d 0%,
+    #f3d58a 35%,
+    #c9a45c 60%,
+    #f5df9b 100%
+  );
+
+  /* Fonts */
+  --font-heading: Georgia, serif;
+  --font-main: Arial, sans-serif;
+
+  /* Layout */
+  --container-width: 1200px;
+  --section-padding: 100px;
+}
